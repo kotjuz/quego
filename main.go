@@ -3,9 +3,9 @@ package main
 import (
 	"fmt"
 
-	"github.com/google/uuid"
+	"github.com/kotjuz/quego/job"
 )
 
 func main() {
-	fmt.Printf(uuid.New().String())
+	fmt.Println(job.NewJob("test", map[string]interface{}{"test": 1}))
 }

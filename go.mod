@@ -1,4 +1,4 @@
-module github.com/kotjuz/quego.git
+module github.com/kotjuz/quego
 
 go 1.24.1
 
